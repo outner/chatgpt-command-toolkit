@@ -1,0 +1,28 @@
+{
+  "name": "chatgpt-command-toolkit",
+  "language": "id",
+  "commands": [
+    {"command":"/manusia","purpose":"Menulis natural dan luwes."},
+    {"command":"/jelaskan5","aliases":["/anak5tahun"],"purpose":"Menjelaskan dengan bahasa sangat sederhana."},
+    {"command":"/singkat","purpose":"Memberi jawaban sesingkat mungkin tanpa kehilangan inti."},
+    {"command":"/pakar","purpose":"Menjawab pada tingkat spesialis."},
+    {"command":"/riset","purpose":"Melakukan riset mendalam dan memisahkan fakta dari interpretasi."},
+    {"command":"/kritik","purpose":"Menemukan kelemahan, asumsi, risiko, dan celah."},
+    {"command":"/strategi","purpose":"Menyusun pendekatan jangka menengah atau panjang."},
+    {"command":"/ceo","purpose":"Menganalisis dari sudut pandang pengambil keputusan."},
+    {"command":"/promptengineer","purpose":"Menyempurnakan prompt agar spesifik dan mudah dieksekusi."},
+    {"command":"/copywriter","purpose":"Menulis materi komunikasi yang persuasif dan etis."},
+    {"command":"/seo","purpose":"Mengoptimalkan konten untuk pencarian secara alami."},
+    {"command":"/viral","purpose":"Mengembangkan ide konten dengan potensi interaksi tinggi tanpa menjamin viral."},
+    {"command":"/guru","purpose":"Mengajar dengan alur yang jelas dan sederhana."},
+    {"command":"/ringkas","purpose":"Merangkum inti dan poin-poin kunci."},
+    {"command":"/sederhanakan","purpose":"Menyederhanakan materi kompleks tanpa mengubah makna."},
+    {"command":"/detail","purpose":"Memberi penjelasan komprehensif dan relevan."},
+    {"command":"/langkahdemilangkah","purpose":"Menyusun langkah kerja secara berurutan."},
+    {"command":"/contoh","purpose":"Memberikan contoh praktis yang relevan."},
+    {"command":"/bandingkan","purpose":"Membandingkan opsi dengan kriteria yang konsisten."},
+    {"command":"/prokontra","purpose":"Menjelaskan keuntungan dan kerugian secara seimbang."},
+    {"command":"/keputusan","purpose":"Membantu menilai opsi dan konsekuensi keputusan."},
+    {"command":"/perencana","purpose":"Menyusun rencana yang dapat ditindaklanjuti."}
+  ]
+}
