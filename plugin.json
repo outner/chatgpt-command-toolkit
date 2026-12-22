@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chatgpt-command-toolkit",
+  "version": "1.0.0",
+  "description": "Skill berbahasa Indonesia dengan 22 perintah kerja untuk penulisan, penjelasan, riset, analisis, strategi, keputusan, dan optimasi konten.",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ChatGPT Command Toolkit",
+        "shortDescription": "22 perintah kerja AI",
+        "longDescription": "Paket skill berbahasa Indonesia yang mengenali 22 prefiks perintah seperti /manusia, /singkat, /riset, /kritik, /promptengineer, /copywriter, /seo, dan /viral. Gabungkan perintah untuk mengarahkan gaya, kedalaman, metode, dan format jawaban. Dirancang untuk membantu penulisan, naskah voice-over, ide konten, strategi media sosial, riset, prompt desain, dan produksi video. Hanya menerapkan perintah yang diminta pengguna serta tetap mengutamakan akurasi, verifikasi fakta, dan instruksi spesifik pengguna.",
+        "category": "Productivity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Gunakan ChatGPT Command Toolkit untuk menerapkan perintah yang saya tulis.",
+          "Bantu saya membuat konten dengan kombinasi perintah yang sesuai.",
+          "Tampilkan daftar 22 perintah dan contoh cara menggunakannya."
+        ]
+      }
+    }
+  }
+}
